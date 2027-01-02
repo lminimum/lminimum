@@ -38,8 +38,8 @@ Currently working on projects related to **AI** and exploring new tech! :sparkle
 
 - After ten years of perseverance and hard work, I will reap even greater rewards and become a better version of myself.
   <!--progress-->
-Progress: { ▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░ } 19%
+Progress: { ▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░ } 20%
 
-Updated on 2027-01-01
+Updated on 2027-01-02
 
 <!--endprogress-->
